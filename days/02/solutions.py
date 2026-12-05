@@ -45,10 +45,10 @@ def part_1(input_data: str):
 
 def part_2():
     input = read_file("input.txt").strip()
-    input = "vrvbvg"
+    input = "groovyyoyo"
     input = list(input)
 
-    pattern = list("roygbv")
+    pattern = list("rvobgy")
     map_to = {}
     map_from = {}
     for idx, c in enumerate(pattern):
